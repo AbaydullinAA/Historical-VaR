@@ -1,0 +1,37 @@
+Черновик CORE до исправлений
+snapshot_id | code | as_of | revision | published | ticker | quantity
+2 | CORE | 2026-06-29 | 1 | False | ALFA | 280
+2 | CORE | 2026-06-29 | 1 | False | GAMMA | 5
+
+Опубликованный состав CORE
+snapshot_id | code | as_of | revision | published | ticker | quantity
+2 | CORE | 2026-06-29 | 1 | True | ALFA | 300
+2 | CORE | 2026-06-29 | 1 | True | BETA | 100
+
+Версия цен: 1
+
+Сохранённые расчёты (₽)
+run_id | code | as_of | portfolio_value | var_amount | limit_amount | excess | status
+1 | CORE | 2026-06-26 | 45166.01 | 1806.64 | 1700.00 | 106.64 | BREACH
+2 | CORE | 2026-06-29 | 50000.00 | 2000.00 | 1500.00 | 500.00 | BREACH
+3 | DEF | 2026-06-29 | 4000.00 | 36.00 | 900.00 | 0 | OK
+4 | NEW | 2026-06-29 | 5250.00 | 145.00 | — | — | NO_LIMIT
+
+Превышения на дату оценки
+code | as_of | revision | run_id | var_amount | limit_amount | excess
+CORE | 2026-06-29 | 1 | 2 | 2000.00 | 1500.00 | 500.00
+
+Пять худших сценариев CORE
+run_id | trade_date | previous_date | pnl | signed_loss
+2 | 2026-02-25 | 2026-02-24 | -2000.00 | 2000.00
+2 | 2026-03-16 | 2026-03-13 | -2000.00 | 2000.00
+2 | 2026-04-03 | 2026-04-02 | -2000.00 | 2000.00
+2 | 2026-04-23 | 2026-04-22 | -2000.00 | 2000.00
+2 | 2026-05-15 | 2026-05-14 | -2000.00 | 2000.00
+
+Динамика CORE
+as_of | run_id | revision | price_set_id | var_amount | status | delta
+2026-06-26 | 1 | 1 | 1 | 1806.64 | BREACH | —
+2026-06-29 | 2 | 1 | 1 | 2000.00 | BREACH | 193.36
+
+Воспроизведение #2: VaR 2000.00 ₽, совпали все 100 сценариев.
